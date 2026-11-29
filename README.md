@@ -28,10 +28,15 @@ Or add the server alone as a custom connector in Claude (web, desktop, Cowork):
 
 ## Use your own canvas
 
-Without pairing, the server keeps a private scratch canvas: you can build and
-inspect diagrams and get a share link, but simulation needs the browser. To let
-Claude run simulations in your own tab, open https://blockwerk.tech, click
-**Connect AI**, and use the connector URL shown there instead.
+Without a tab, the server keeps a private diagram for each conversation: you
+can build and inspect diagrams and get a share link, and in clients that show
+the inline BlockWerk view (claude.ai, Claude Desktop) the diagram also runs
+there, with its signals and step metrics. Optimisation, auto-tuning, Bode/FFT,
+code generation and the other engine tools need your own blockwerk.tech tab.
+Ask Claude to connect it: `connect_browser_tab` gives a one-time link (valid
+10 minutes); open it and allow the connection in the tab. Or open
+https://blockwerk.tech, click **Connect AI**, and use the connector URL shown
+there, which is tied to that tab.
 
 ## Example prompts
 
