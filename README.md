@@ -12,13 +12,7 @@ live [BlockWerk](https://blockwerk.tech) canvas.
 | `skills/blockwerk-simulation` | How to build, run, read and tune a diagram with those tools |
 | `commands/simulate.md`        | `/blockwerk:simulate <system>` — model a system in one go   |
 
-Full setup guide: <https://blockwerk.tech/connect-ai>
-
-## Get it
-
-Add the plugin from the Claude plugin directory. The BlockWerk server can
-also be added on its own as a custom connector in Claude, with the connector
-URL from <https://blockwerk.tech/connect-ai>.
+More about BlockWerk and AI: <https://blockwerk.tech/connect-ai>
 
 ## Use your own canvas
 
@@ -28,9 +22,7 @@ the inline BlockWerk view (claude.ai, Claude Desktop) the diagram also runs
 there, with its signals and step metrics. Optimisation, auto-tuning, Bode/FFT,
 code generation and the other engine tools need your own blockwerk.tech tab.
 Ask Claude to connect it: `connect_browser_tab` gives a one-time link (valid
-10 minutes); open it and allow the connection in the tab. Or open
-https://blockwerk.tech, click **Connect AI**, and use the connector URL shown
-there, which is tied to that tab.
+10 minutes); open it and allow the connection in the tab.
 
 ## Example prompts
 
