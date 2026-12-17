@@ -1,13 +1,16 @@
 {
   "name": "blockwerk",
-  "version": "1.1.6",
-  "description": "Build, run and analyse block-diagram simulations — PID loops, transfer functions, state-space models — on a live BlockWerk canvas.",
+  "displayName": "BlockWerk",
+  "version": "1.1.7",
+  "description": "Design, simulate and tune control systems with Claude — PID loops, transfer functions, state-space, step and Bode — in BlockWerk, the browser-based Simulink alternative. No account needed.",
   "author": {
     "name": "BlockWerk",
     "email": "blockwerk.tech@outlook.com",
     "url": "https://blockwerk.tech"
   },
   "homepage": "https://blockwerk.tech/connect-ai",
+  "documentationUrl": "https://blockwerk.tech/connect-ai",
+  "supportUrl": "https://blockwerk.tech/connect-ai#support",
   "license": "MIT",
   "keywords": ["simulation", "control-systems", "block-diagram", "pid", "engineering", "mcp"],
   "icon": ".claude-plugin/icon.png",
