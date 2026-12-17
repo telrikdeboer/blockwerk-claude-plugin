@@ -6,25 +6,19 @@ live [BlockWerk](https://blockwerk.tech) canvas.
 
 ## What it contains
 
-| Part                          | Purpose                                                       |
-| ----------------------------- | ------------------------------------------------------------- |
-| `.mcp.json`                   | The remote BlockWerk MCP server (streamable HTTP, no sign-in) |
-| `skills/blockwerk-simulation` | How to build, run, read and tune a diagram with those tools   |
-| `commands/simulate.md`        | `/blockwerk:simulate <system>` — model a system in one go     |
+| Part                          | Purpose                                                     |
+| ----------------------------- | ----------------------------------------------------------- |
+| MCP server                    | The remote BlockWerk server (streamable HTTP, no sign-in)   |
+| `skills/blockwerk-simulation` | How to build, run, read and tune a diagram with those tools |
+| `commands/simulate.md`        | `/blockwerk:simulate <system>` — model a system in one go   |
 
 Full setup guide: <https://blockwerk.tech/connect-ai>
 
-## Install
+## Get it
 
-In Claude Code:
-
-```bash
-claude plugin install blockwerk@claude-plugins-official
-```
-
-Or add the server alone as a custom connector in Claude (web, desktop, Cowork):
-**Settings → Connectors → Add custom connector**, URL
-`https://blockwerk-mcp-worker.blockwerk.workers.dev/`.
+Add the plugin from the Claude plugin directory. The BlockWerk server can
+also be added on its own as a custom connector in Claude, with the connector
+URL from <https://blockwerk.tech/connect-ai>.
 
 ## Use your own canvas
 

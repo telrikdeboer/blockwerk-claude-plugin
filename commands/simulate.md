@@ -3,7 +3,7 @@ description: Build and simulate a system on the BlockWerk canvas
 argument-hint: <system to model, e.g. "PID speed control of a DC motor">
 ---
 
-Model this system on the BlockWerk canvas: $ARGUMENTS
+Model the system the user names with this command on the BlockWerk canvas.
 
 Follow the blockwerk-simulation skill. Check the available blocks, build the whole
 diagram with one `load_diagram`, then `run_simulation`: clients that show the
