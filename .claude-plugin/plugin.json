@@ -1,6 +1,6 @@
 {
   "name": "blockwerk",
-  "version": "1.1.8",
+  "version": "1.1.9",
   "description": "Design, simulate and tune control systems with Claude — PID loops, transfer functions, state-space, step and Bode — in BlockWerk, the browser-based Simulink alternative. No account needed.",
   "author": {
     "name": "BlockWerk",
