@@ -1,0 +1,18 @@
+{
+  "name": "blockwerk",
+  "displayName": "BlockWerk",
+  "version": "1.1.9",
+  "description": "Model, simulate and analyse dynamic systems and control loops (PID, transfer functions, state-space, step, Bode, FFT) with BlockWerk.",
+  "logo": "assets/icon.png",
+  "author": {
+    "name": "BlockWerk",
+    "url": "https://blockwerk.tech"
+  },
+  "homepage": "https://blockwerk.tech/connect-ai",
+  "repository": "https://github.com/telrikdeboer/blockwerk-claude-plugin",
+  "suggestedPrompts": [
+    "Build and simulate a PID control loop for a first-order plant in BlockWerk",
+    "Model a DC motor speed controller and report rise time, overshoot and steady-state error",
+    "Create a Bode analysis diagram for a second-order transfer function and share the link"
+  ]
+}

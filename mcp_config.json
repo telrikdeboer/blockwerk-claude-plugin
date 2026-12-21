@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "blockwerk": {
+      "serverUrl": "https://blockwerk-mcp-worker.blockwerk.workers.dev/"
+    }
+  }
+}
