@@ -12,6 +12,6 @@
   "supportUrl": "https://blockwerk.tech/connect-ai#support",
   "license": "MIT",
   "keywords": ["simulation", "control-systems", "block-diagram", "pid", "engineering", "mcp"],
-  "icon": "./.claude-plugin/icon.png",
+  "icon": ".claude-plugin/icon.png",
   "privacyPolicyUrl": "https://blockwerk.tech/privacy"
 }
