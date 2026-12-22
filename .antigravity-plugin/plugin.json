@@ -3,7 +3,7 @@
   "displayName": "BlockWerk",
   "version": "1.1.9",
   "description": "Model, simulate and analyse dynamic systems and control loops (PID, transfer functions, state-space, step, Bode, FFT) with BlockWerk.",
-  "logo": "assets/icon.png",
+  "logo": ".claude-plugin/icon.png",
   "author": {
     "name": "BlockWerk",
     "url": "https://blockwerk.tech"
